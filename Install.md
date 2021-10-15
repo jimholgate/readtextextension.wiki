@@ -4,6 +4,6 @@
 * Open the extension with the [LibreOffice][2] or [Apache OpenOffice][3] application.  Approve the license. 
 * Restart the program. 
 
-[1]: http://aoo-extensions.sourceforge.net/en/project/Read_Text "Download"
-[2]: http://www.libreoffice.org "LibreOffice"
-[3]: http://www.openoffice.org "Apache OpenOffice"
+[1]: https://extensions.openoffice.org/en/project/read-text "Download"
+[2]: https://www.libreoffice.org "LibreOffice"
+[3]: https://www.openoffice.org "Apache OpenOffice"
