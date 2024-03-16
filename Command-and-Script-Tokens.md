@@ -29,3 +29,6 @@ When you need these values in a command or a script use the appropriate token. W
 * The first 249 letters of the selected text encoded for URL (OOO_WEBTEXT250) 
 * The first 999 letters of the selected text encoded for URL (OOO_WEBTEXT)
 * The first 9999 letters of the selected text encoded for URL (OOO_WEBTEXTBIG)
+* A session identifier (SESSION_ID)
+* A one-time identifier (UNIQUE_ID)
+* An anonymous identifier for the current user (USER_ID)
