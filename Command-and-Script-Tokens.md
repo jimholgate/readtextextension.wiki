@@ -1,5 +1,7 @@
 # Command and Script Tokens
 
+!["About" Dialog shows information for the tool that is in use.](https://raw.githubusercontent.com/jimholgate/readtextextension/master/wiki/Dialog3.png)
+
 When you need these values in a command or a script use the appropriate token. When the add-on is executed, the value in brackets is replaced by the actual string required.
 
 * Current date as spoken in region (DATE)
